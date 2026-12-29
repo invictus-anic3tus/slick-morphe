@@ -12,6 +12,7 @@ internal val slickFeatures =
         nicknames,
         copyMessage,
         copyReacted,
+        emojiButton,
         characterCounter,
         clearUrls,
         messageLogger,
